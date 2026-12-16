@@ -237,6 +237,13 @@ This document is the implementation checklist and progress record. Checked items
 - **Browser verified:** Actual PlayerProvider/MusicPlayer in an isolated simulated auth/API/media fixture: recover at 45 seconds onto a new source without changing the queue occurrence or duplicating the listening-start event; paused seek at 75 seconds; retained quality/pause; pending cancellation; denied source removal and explicit retry; Next while reconnecting and stale-response rejection; logout clearing and late-response denial. Final preview has no browser errors. The final build removes ignored fixture code. No production credentials, media/API requests or library writes are used for this simulation.
 - **Remaining/setup:** Deploy the frontend and test real expired media/range requests, long streams and physical Android/iOS/background behavior. Source replacement may buffer; gapless/seamless playback is not claimed. No new environment variables, backend migration, storage or auth changes are required. Guarded permanent cleanup, loudness/normalization, advanced transitions and the remaining Phase 6 hosted checks are still pending. See `MUSIC_STREAMING.md`. Offline work stays deferred.
 
+### 2026-12-16 — Change 29: Automated GitHub project checks
+
+- **Done locally:** Add `.github/workflows/ci.yml` for every push, pull request and manual run. Two independent Ubuntu 24.04/Node 22 jobs use locked installs: frontend tests/full lint/production build, and backend tests with FFmpeg installed and `FFMPEG_PATH` configured so real encoder tests run.
+- **Done locally:** Pin official checkout/setup-node actions to verified full commits, use read-only repository permission, disable persisted checkout credentials, bound jobs to 15 minutes and cancel superseded runs. Cache npm packages by lockfile. No production credentials, database/storage access, deployment or artifact uploads are configured.
+- **Validation:** Workflow YAML parses and job bounds/action pins check out. All 153 frontend tests, full frontend lint and production build pass locally; existing lint warnings and bundle-size advice remain non-fatal. The first GitHub run and backend regression result will be recorded after verification.
+- **Remaining/setup:** Requiring these checks before merging needs a separate GitHub branch rule; direct pushes/deployments are not gated automatically. Hosted/browser/mobile playback, audible EQ, backup restoration, guarded cleanup and true gapless/crossfade remain pending. Offline stays deferred. See `CONTINUOUS_INTEGRATION.md`.
+
 ### 2026-11-07 — Change 28: Music equalizer controls and browser persistence
 
 - **Done locally:** Expose the existing three-band EQ in Now Playing → Audio with preset selection, labelled Bass/Mid/Treble sliders and Reset equalizer. Reset restores Flat/0 dB. Share settings with existing podcast controls; retain existing filter frequencies and preset values.
@@ -567,7 +574,8 @@ The current backend tests cover a small set of mocked API responses. Add focused
 - [ ] Test importing a full album, duplicate detection, metadata correction, deletion, and cleanup.
 - Deferred: new offline-music reload/seeking/quota tests. Continue checking existing session and cache protections when those modules change.
 - [ ] Test search ordering, stale responses, large libraries, and unavailable tracks.
-- [ ] Run frontend build/lint and relevant backend checks in continuous integration.
+- [x] Run frontend build/lint and relevant backend checks in continuous integration.
+  - Change 29 adds GitHub jobs for frontend tests/lint/build and backend tests with real FFmpeg fixtures. Branch-rule enforcement and hosted/device acceptance remain separate.
 - [ ] Verify key listening flows on desktop, Android, and iOS, including accessibility checks.
 - [ ] Perform and document a successful database/media restore before relying on the app as the only library copy.
 
