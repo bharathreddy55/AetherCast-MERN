@@ -20,3 +20,7 @@ Open the repository's Actions tab and select **Project checks**. Inspect the fai
 Workflow failure must be fixed in source or configuration, rather than hidden with `continue-on-error` or disabled tests. If the runner cannot download dependencies or FFmpeg, the installation step fails explicitly. GitHub Actions availability, repository policy and hosted runner capacity can also prevent a run.
 
 These checks establish automated regression/build coverage. Hosted auth/media storage, backup restoration, browser/mobile playback and actual audible equalizer acceptance remain separate requirements. Offline work stays deferred.
+
+## First verified run
+
+On 2026-12-16, [run 1](https://github.com/bharathreddy55/AetherCast-MERN/actions/runs/49854099692) for `2c92294011872ab82a270e70b887e6ce6586f42e` completed both jobs successfully. Linux/Node 22 locked installs passed; frontend completed 153 tests, lint and build; backend completed all 386 tests across 29 suites with no skips using FFmpeg 6.1.1. The six real encoder tests therefore passed in CI, not just their mocked counterparts. Existing lint/bundle advisories remain. This is CI verification, not a production deployment or hosted listening test.
