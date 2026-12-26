@@ -2,9 +2,25 @@
 
 AetherCast is being adapted into a private, ad-free music app for the owner's library, with optional podcasts. Follow [NEEDED_CAHNGES.MD](NEEDED_CAHNGES.MD) for progress, [PRIVATE_SETUP.md](PRIVATE_SETUP.md) for required deployment settings, [MUSIC_IMPORTS.md](MUSIC_IMPORTS.md) for imports and [MUSIC_LIBRARY.md](MUSIC_LIBRARY.md) for music browsing/playback. The owner reports completing the initial hosted setup; the latest library/player changes still need live verification. The podcast platform documentation below describes the original app and may differ from current owner-only behavior.
 
-### 🌐 Live Deployments
-- **Frontend App**: [aether-cast-mern.vercel.app](https://aether-cast-mern.vercel.app/)
-- **Backend API**: [podcast-backend-3lt7.onrender.com](https://podcast-backend-3lt7.onrender.com)
+## Podcast guest demo
+
+Open [frontend/public/demo.html](frontend/public/demo.html) in a browser from a local checkout, or choose **Try the guest demo** on the sign-in screen. The standalone page works without an account, server, or environment file. It uses four fictional shows, original scripts, and synthetic speech. Saved shows stay in memory until you reload. The owner's library and API are never queried by the demo.
+
+### Archived walkthroughs
+
+These silent, captioned recordings show the running guest demo. Download the WebM files if your repository viewer does not play them inline.
+
+- [Find and save a show](docs/tour/discover.webm) — search for “sky”, select *Field Notes*, filter by Science, and open Saved.
+- [Listen and read along](docs/tour/listen.webm) — play *A sky full of time*, expand its transcript, and pause.
+
+![Guest catalog with four shows and the episode player](docs/tour/catalog.png)
+
+<details>
+<summary>View the episode transcript screenshot</summary>
+
+![Field Notes selected with its transcript open and playback paused](docs/tour/transcript.png)
+
+</details>
 
 ---
 

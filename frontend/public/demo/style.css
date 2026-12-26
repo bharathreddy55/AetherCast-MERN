@@ -1,0 +1,42 @@
+* { box-sizing: border-box }
+body { margin: 0; color: #211932; font: 16px/1.45 "Segoe UI", sans-serif; background: #f8f7fc }
+header, main { width: min(1140px, 92%); margin: auto }
+header, header strong, .intro, nav { display: flex; align-items: center; gap: 10px }
+header, .intro { justify-content: space-between }
+header { height: 80px; border-bottom: 1px solid #dedbe8 }
+header strong { font-size: 23px; letter-spacing: -1px }
+header span, b { font-size: 12px; color: #7036b6; text-transform: uppercase; letter-spacing: 1.4px; font-weight: 700 }
+main { display: grid; grid-template-columns: 1.85fr 1fr; gap: 4%; padding: 36px 0 }
+h1, h2, p { margin: 0 0 8px; line-height: 1.2 }
+h1 { font-size: clamp(30px, 4vw, 46px); letter-spacing: -1.8px }
+p, small { color: #645e72; line-height: 1.5 }
+button, input { color: inherit; font: inherit; background: white; border: 1px solid #dedbe8; border-radius: 30px; padding: 8px 15px }
+button { cursor: pointer; font-size: 14px; font-weight: 600 }
+button:hover { border-color: #883cde }
+input { width: 100%; margin: 16px 0; border-radius: 14px; padding: 14px 18px }
+nav { flex-wrap: wrap; margin-bottom: 24px; gap: 7px }
+nav [aria-pressed=true], #save { background: #732ac5; color: white; border-color: transparent }
+#catalog { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px }
+#catalog button { border-radius: 20px; padding: 0; overflow: hidden; text-align: left }
+#catalog [aria-pressed=true] { outline: 2px solid #883cde; outline-offset: 2px }
+#catalog img, #cover { width: 100%; display: block; object-fit: cover }
+#catalog img { height: 128px }
+#catalog span { display: grid; padding: 12px 18px 16px }
+#catalog strong { font-size: 21px; letter-spacing: -.5px }
+#catalog small { font-size: 14px; font-weight: 400 }
+aside { background: #fff; border: 1px solid #e5deee; border-radius: 24px; padding: 24px; align-self: start; box-shadow: 0 14px 40px #361a660c }
+#cover { height: 226px; border-radius: 14px; margin: 18px 0 }
+audio { width: 100%; margin: 10px 0 }
+details { border-block: 1px solid #e9e6ef; padding: 14px 0; margin-bottom: 12px }
+summary { cursor: pointer; font-weight: 600 }
+details p { margin-top: 10px; font-size: 15px }
+@media(max-width:800px) {
+  main { grid-template-columns: 100%; gap: 24px; padding: 24px 0 }
+  #catalog { gap: 12px }
+  #catalog span { padding: 10px }
+  #catalog strong { font-size: 17px }
+  header strong { font-size: 20px }
+  button { padding: 8px 12px }
+  aside { padding: 16px }
+}
+#cover { object-position: center 67% }

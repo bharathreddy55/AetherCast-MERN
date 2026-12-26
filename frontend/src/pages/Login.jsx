@@ -218,6 +218,7 @@ export default function Login() {
           <p style={{ fontFamily: 'var(--font-sans)' }}>
             This is a private library. Sign in with the owner's account.
           </p>
+          <a href="/demo.html">Try the guest demo with sample podcasts</a>
         </div>
       </div>
 

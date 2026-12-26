@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AetherCast • Guest demo</title>
+  <link rel="icon" href="aether-icon.svg">
+  <link rel="stylesheet" href="demo/style.css">
+  <script defer src="demo/player.js"></script>
+</head>
+<body>
+  <header>
+    <strong><img src="aether-icon.svg" width="36" height="36" alt="">AetherCast</strong>
+    <span>Guest demo</span>
+  </header>
+  <main>
+    <section aria-label="Podcast catalog">
+      <h1>Discover podcasts</h1>
+      <p>Four fictional shows with short, computer-narrated episodes.</p>
+      <input type="search" aria-label="Search shows and episodes" placeholder="Search shows and episodes">
+      <nav aria-label="Filter shows"></nav>
+      <div id="catalog"></div>
+      <p id="empty" role="status" hidden></p>
+    </section>
+    <aside aria-label="Episode player">
+      <div class="intro"><b>EPISODE PREVIEW</b><button id="save"></button></div>
+      <img id="cover" alt="">
+      <h2></h2>
+      <p id="byline"></p>
+      <audio controls preload="metadata" aria-label="Episode audio"></audio>
+      <details><summary>Transcript</summary><p id="script"></p></details>
+      <small>Saved shows clear when you reload.</small>
+    </aside>
+  </main>
+</body>
+</html>

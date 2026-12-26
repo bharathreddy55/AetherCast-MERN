@@ -20,12 +20,11 @@ Welcome to **VOX**, a premium MERN stack podcast streaming platform built for in
 
 VOX uses **Supabase Auth** for secure, token-based user sessions.
 
-### Creating an Account
-1. Visit the [VOX App](https://aether-cast-mern.vercel.app/).
-2. Click **Sign Up** in the top navigation bar.
-3. Fill in your **Name**, **Username**, **Email**, and **Password**.
-4. Alternatively, click **Continue with Google** to sign up instantly.
-5. Once registered, you will be automatically logged in with the default **Listener** role.
+### Trying the guest demo
+
+Open `frontend/public/demo.html` from a local checkout or select **Try the guest demo** on the sign-in screen. Search for “sky”, choose **Field Notes**, and press Play. Open **Transcript** to read along. Choose **+ Save**, then **Saved** to revisit the show. Reload to reset the demo.
+
+The [archived walkthroughs](README.md#archived-walkthroughs) show both flows. The live library is owner-only. The account and role instructions below describe the original platform.
 
 ### Logging In
 1. Click **Log In** in the top navigation bar.
