@@ -1,4 +1,12 @@
-# AetherCast — A Production-Style MERN Podcast Streaming Platform
+# AetherCast
+
+[![Project checks](https://github.com/bharathreddy55/AetherCast-MERN/actions/workflows/ci.yml/badge.svg)](https://github.com/bharathreddy55/AetherCast-MERN/actions/workflows/ci.yml)
+
+[**Open the public podcast demo**](https://aether-cast-mern.vercel.app/demo.html) · [Owner setup](PRIVATE_SETUP.md) · [Testing](CONTINUOUS_INTEGRATION.md)
+
+Play a sample episode, open its transcript and save a show. The demo uses fictional content and never connects to the private music library.
+
+## Private music library
 
 AetherCast is being adapted into a private, ad-free music app for the owner's library, with optional podcasts. Follow [NEEDED_CAHNGES.MD](NEEDED_CAHNGES.MD) for progress, [PRIVATE_SETUP.md](PRIVATE_SETUP.md) for required deployment settings, [MUSIC_IMPORTS.md](MUSIC_IMPORTS.md) for imports and [MUSIC_LIBRARY.md](MUSIC_LIBRARY.md) for music browsing/playback. The owner reports completing the initial hosted setup; the latest library/player changes still need live verification. The podcast platform documentation below describes the original app and may differ from current owner-only behavior.
 
@@ -24,7 +32,29 @@ These silent, captioned recordings show the running guest demo. Download the Web
 
 ---
 
-## 🛠️ Tech Stack & Architecture 
+## Development checks
+
+Use Node.js 22 and install dependencies separately in each directory. From the project root:
+
+```sh
+cd frontend
+npm ci
+npm test
+npm run lint
+npm run build
+cd ../backend
+npm ci
+npm test
+```
+
+For media tests set `FFMPEG_PATH` to your installed FFmpeg executable. See [the successful CI run](https://github.com/bharathreddy55/AetherCast-MERN/actions/runs/51910877383) and [test environment notes](CONTINUOUS_INTEGRATION.md). These tests do not certify a live deployment.
+
+<details>
+<summary>Original podcast platform architecture, local setup and API reference</summary>
+
+The following notes document the earlier podcast application. Use [private setup](PRIVATE_SETUP.md) for the current music deployment.
+
+## Tech Stack & Architecture 
 
 - **Frontend**: React 18 (Vite), Context API, React Router v6, Lucide Icons, Canvas API, IntersectionObserver, Service Workers (PWA).
 - **Backend**: Node.js, Express.js, MVC Architecture, Mongoose ODM, Multer file uploads.
@@ -186,3 +216,5 @@ npm run dev
 | `GET` | `/api/admin/stats` | Platform-wide metrics | Private | Admin |
 | `PUT` | `/api/admin/users/:id/status` | Suspend or reactivate a user | Private | Admin |
 | `PUT` | `/api/admin/users/:id/role` | Change a user's role | Private | Admin |
+
+</details>

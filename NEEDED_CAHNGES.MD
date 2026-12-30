@@ -618,3 +618,9 @@ The initial release is complete when this scenario works reliably and the owner'
 - **Plan:** Add `IMPLEMENTATION_PLAN.md` with architecture, phased work, proposed data records, open source/AI/native/offline decisions and acceptance checks. References remain advisory; the owner and implementer retain final decisions. Preserve the existing fresh-credential policy.
 - **Validation:** Check local Markdown links, pinned source references and whitespace. No external app was executed, no provider/model account was tested, and no runtime behavior changed in this research batch. Existing interface work in progress is preserved and excluded from this research commit.
 - **Recommended next:** Verify the foundation/interface draft, then implement queue occurrence identity, full-album context, editing, shuffle and repeat. Feature checklist items remain pending until implemented and verified.
+
+## Public repository presentation · 2026-12-30
+
+- Separated the public podcast demo from the private library setup and grouped historical podcast documentation.
+- Checked the demo path, package scripts and the successful Project checks run 51910877383. Documentation only. No live library or account data used.
+- Hosted playback and owner acceptance remain separate checks.
